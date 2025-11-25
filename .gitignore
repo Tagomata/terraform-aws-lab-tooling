@@ -1,0 +1,17 @@
+#Terraform
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+*.crash
+*.tfplan
+
+.terraform/
+.terraform.lock.hcl
+
+*.pem
+*.key
+*.pub
+*.p12
+*.cer
+*.crt
+
